@@ -30,9 +30,9 @@ Snap zooms, camera shutters, flashes and falling prints, all cut to the voice.
 
 <table>
   <tr>
-    <td width="33%"><a href="demos/moon.mp4"><img src="images/moon.webp" alt="The Moon is leaving us" width="100%"></a></td>
-    <td width="33%"><a href="demos/octopus.mp4"><img src="images/octopus.webp" alt="Three hearts" width="100%"></a></td>
-    <td width="33%"><a href="demos/venice.mp4"><img src="images/venice.webp" alt="The city on a forest" width="100%"></a></td>
+    <td width="33%"><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/moon.mp4"><img src="images/moon.webp" alt="The Moon is leaving us" width="100%"></a></td>
+    <td width="33%"><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/octopus.mp4"><img src="images/octopus.webp" alt="Three hearts" width="100%"></a></td>
+    <td width="33%"><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/venice.mp4"><img src="images/venice.webp" alt="The city on a forest" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><b>The Moon is leaving us</b></td>
@@ -40,8 +40,8 @@ Snap zooms, camera shutters, flashes and falling prints, all cut to the voice.
     <td align="center"><b>The city on a forest</b></td>
   </tr>
   <tr>
-    <td><a href="demos/coffee.mp4"><img src="images/coffee.webp" alt="What coffee really does" width="100%"></a></td>
-    <td><a href="demos/ai-writing.mp4"><img src="images/ai-writing.webp" alt="One word at a time" width="100%"></a></td>
+    <td><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/coffee.mp4"><img src="images/coffee.webp" alt="What coffee really does" width="100%"></a></td>
+    <td><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/ai-writing.mp4"><img src="images/ai-writing.webp" alt="One word at a time" width="100%"></a></td>
     <td valign="middle" align="center"><b>Yours next.</b><br><br>Any topic with a surprise in it works.</td>
   </tr>
   <tr>
@@ -53,7 +53,7 @@ Snap zooms, camera shutters, flashes and falling prints, all cut to the voice.
 
 It makes wide videos too:
 
-<p align="center"><a href="demos/eiffel-wide.mp4"><img src="images/eiffel-wide.webp" alt="The Eiffel Tower grows every summer, a wide video" width="80%"></a></p>
+<p align="center"><a href="https://claudeworkflows.github.io/claude-vox-style-edit/demos/eiffel-wide.mp4"><img src="images/eiffel-wide.webp" alt="The Eiffel Tower grows every summer, a wide video" width="80%"></a></p>
 
 ## How it works
 
